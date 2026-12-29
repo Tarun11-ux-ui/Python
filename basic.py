@@ -1,1 +1,1 @@
-print("abesit")
+print("abes")
